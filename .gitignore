@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment Variables
+.env
+backend/.env
+
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.db
+backend/*.db
+lexassist.db
+backend/lexassist.db
+
+# Data and Datasets (Now in Supabase)
+backend/data/
+backend/uploads/
+extracted_datasets/
+
+# Docker Archives and Temp files
+*.tar
+.tmp-*
+
+# Zoho Logs
+catalyst-debug.log
+
+# Legacy Indices
+backend/index/
+*.index
+*.pkl

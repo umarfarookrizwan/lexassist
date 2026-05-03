@@ -1,0 +1,45 @@
+
+services:
+  db:
+    image: ankane/pgvector:v0.5.1
+    container_name: lexassist-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: lexassist
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  backend:
+    build: ./backend
+    container_name: lexassist-backend
+    depends_on:
+      - db
+    env_file:
+      - ./backend/.env
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/lexassist
+    volumes:
+      - ./backend:/app
+      - /app/venv # Don't overwrite the container's venv with local one
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: .
+    container_name: lexassist-frontend
+    depends_on:
+      - backend
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules # Don't overwrite the container's node_modules
+    environment:
+      - VITE_API_URL=http://localhost:8000
+
+volumes:
+  postgres_data:

@@ -1,0 +1,1 @@
+SELECT * FROM "legal_act_sections" LIMIT 1000;

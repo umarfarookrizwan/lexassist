@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\abdul\OneDrive\Documents\lexassist\backend\kanoon_agent.py", line 73, in _search_via_duckduckgo
+    ddg_results = list(ddgs.text(search_query, max_results=max_results))
+                       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdul\AppData\Local\Programs\Python\Python313\Lib\site-packages\duckduckgo_search\duckduckgo_search.py", line 198, in text
+    raise DuckDuckGoSearchException(err)
+duckduckgo_search.exceptions.DuckDuckGoSearchException: https://www.bing.com/search TimeoutError: ('error sending request for url (https://www.bing.com/search?q=wat+is+the++punishment+for+murder+indian+kanoon+supreme+court)', 'https://www.bing.com/search?q=wat+is+the++punishment+for+murder+indian+kanoon+supreme+court')

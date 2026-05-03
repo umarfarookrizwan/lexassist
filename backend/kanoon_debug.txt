@@ -1,0 +1,3 @@
+query: one supreme court
+DDG result length: 0
+Failed searches. Triggered error response.

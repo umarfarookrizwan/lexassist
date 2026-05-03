@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "39721000000012098",
+      "name": "lexassist",
+      "domain": {
+        "id": "50041814769",
+        "name": "lexassist-60070974369.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60070974369",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

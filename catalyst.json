@@ -1,0 +1,12 @@
+{
+  "client": {
+    "source": "dist"
+  },
+  "appsail": [
+    {
+      "source": "docker-archive://lexassist-backend.tar",
+      "name": "lexassist-backend",
+      "config": "backend/app-config.json"
+    }
+  ]
+}

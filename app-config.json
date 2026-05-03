@@ -1,0 +1,8 @@
+{
+  "command": "uvicorn main:app --host 0.0.0.0 --port 8000",
+  "env_variables": {
+    "DATABASE_URL": "postgresql://postgres:UcXRIEaXGEtEFPHM@db.iyaddunsyebpczypzsct.supabase.co:5432/postgres",
+    "GROQ_API_KEY": "YOUR_GROQ_API_KEY_HERE",
+    "JWT_SECRET_KEY": "lexassist-jwt-a7f3c9e2d1b4-change-me-in-production"
+  }
+}

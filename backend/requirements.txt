@@ -1,0 +1,53 @@
+fastapi
+uvicorn
+pydantic
+
+# AI & Information Retrieval Engine
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+
+# Semantic Vectors & Embeddings
+pgvector
+sentence-transformers
+faiss-cpu
+
+# Hybrid Search (BM25 keywords + TF-IDF)
+rank-bm25
+
+# Chunking & NLP Processing
+spacy
+pypdf
+
+# Database Connections
+SQLAlchemy
+psycopg2-binary
+
+python-dotenv
+python-multipart
+
+# Authentication & Security
+python-jose[cryptography]
+bcrypt
+
+# Document Processing (OCR & PDF)
+PyMuPDF
+pytesseract
+Pillow
+
+# Translation
+deep-translator
+
+# Web Scraping & HTTP
+requests
+beautifulsoup4
+lxml
+duckduckgo-search
+
+# AWS Supreme Court Dataset Connector
+pyarrow
+pandas
+
+# Hugging Face Datasets
+datasets

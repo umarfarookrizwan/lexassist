@@ -1,0 +1,33 @@
+R1: data\BNS\BNS_Sec_358.txt
+   Bharatiya Nyaya Sanhita (BNS), 2023
+Section 358
+
+Description:
+Repeal and savings...
+
+R2: data\Case_Laws\Navtej_Singh_Johar_v_Union_of_India_377.txt
+   therein punishable as Section 377 has been incorporated after taking
+note of the legal systems and principles which prevailed in ancient
+India and now...
+
+R3: data\Case_Laws\Navtej_Singh_Johar_v_Union_of_India_377.txt
+   Section 377
+ IPC renders such persons ineligible for appointment as a
+director of a company.
+31. It is averred that 
+Section 377
+ IPC, by creating a t...
+
+R4: data\BNS\BNS_Sec_211(c).txt
+   Bharatiya Nyaya Sanhita, 2023
+Section 211(c) — If the notice or information is required by an order passed under sub-section (1) of section 394 of thi...
+
+R5: data\Case_Laws\Navtej_Singh_Johar_v_Union_of_India_377.txt
+   Indian Constitution mandates that we must promote fraternity
+amongst the citizens sans which unity shall remain a distant dream.
+26. The petitioners h...
+
+R6: data\Case_Laws\Navtej_Singh_Johar_v_Union_of_India_377.txt
+   privacy may not be extended in order to enable people to indulge in
+unnatural offences and thereby contact AIDS.
+44. It is also the case of the interv...
